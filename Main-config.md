@@ -1,4 +1,4 @@
-The default file can be found here.
+This is the default **config.yml** file.
 Everything is explained inside.
 
 ```yaml
