@@ -10,7 +10,7 @@ conditions:
     value: rank.admin
 ```
 
-#Has minimum stat
+# Has minimum stat
 Only works if **SkRPG** is enabled.
 ```yaml
 conditions:
