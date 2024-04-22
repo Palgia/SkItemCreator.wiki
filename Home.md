@@ -13,6 +13,8 @@ My other Skript **SkRPG** will provide rpg stats and mana mechanics if installed
 * Vanilla enchantments or custom enchantments from AdvancedEnchantments
 * Rarity and lore layout system
 * Item quality built-in system
+* Armor sets
+* Custom crafts
 * Fully customizable
 * Full API
 * Commands and admin GUI (/skic gui)
