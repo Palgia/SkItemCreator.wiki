@@ -76,10 +76,24 @@ dye: 251,55,251
 
 # Trim
 Applies trim to the item (only works if the item is a piece of armor)
-```
+``` yaml
 trim:
   material: gold
   pattern: silence
+```
+
+#Potion color
+Define a custom color for your item if it's a potion. Must be HEX, without #
+``` yaml
+potion-color: "1d1d21"
+```
+# Potion effects
+Define effects for your potion, with the pattern <effect>:<duration>:<amplifier>
+``` yaml
+potion-effects:
+  - "resistance:1000:2"
+  - "regeneration:1000:2"
+  - "speed:1000:2"
 ```
 
 # Attributes
@@ -195,7 +209,7 @@ skript-effects:
   cooleffect1:
     #Chance of 50%
     chance: 50
-    #All events: BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE
+    #All events: BREAK, BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE, DRAG_AND_DROP
     event: BREAK_BLOCK
     #You can cancel events with 'cancel event' line (Does not work if event is not cancellable)
     effects:
@@ -227,7 +241,7 @@ mythic-skills:
   CoolSkill:
     mana-cost: 30
     cooldown: 12 seconds
-    #All events: BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE
+    #All events: BREAK, BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE, DRAG_AND_DROP
     event: RIGHT_CLICK
 ```
 
