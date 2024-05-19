@@ -217,6 +217,22 @@ skript-effects:
       - apply haste 2 to player for 5 seconds replacing the existing effect
       - broadcast "&a%player% has a very good pickaxe ! :)"
 ```
+## Event placeholders
+
+Skript effects features placeholders that let's you interact with event-values.
+
+```yaml
+skript-effects:
+  firedamage:
+    #All events: BREAK, BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE, DRAG_AND_DROP
+    event: DAMAGE
+    #You can cancel events with 'cancel event' line (Does not work if event is not cancellable)
+    effects:
+      - ignite {victim} for 10 seconds
+```
+
+**List of placeholders:** {clicked-item}, {victim}, {attacker}, {event-block}, {clicked-entity}, {clicked-block}, {event-item}, {clicked-slot}  
+
 # Custom durability
 Allows setting a custom durability on the item. The display of the durability can be changed in the config.yml file.  
 ```yaml
