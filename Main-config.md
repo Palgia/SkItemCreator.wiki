@@ -11,6 +11,7 @@ categories:
   - misc
   - tools
   - armors
+  - blocks
 
 #
 #Define the lore layout of items
