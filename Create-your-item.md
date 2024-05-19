@@ -37,6 +37,18 @@ lore:
   - "<#f60e57>line 2"
 ```
 
+# Save NBT
+If your item is a block, you can save the NBT of your item when placed. It means that when a player break the block,
+the item with the full original nbt (lore, name etc.) will drop.
+
+**Warning: Saving NBT in blocks is not natively supported by Minecraft. So please avoid using blocks that can be
+  changed by physics or other things, such as grass, ice... Or disable it by yourself.**
+**Note: Blocks which have this setting enabled can't be pushed by pistons.**
+
+```yaml
+save-nbt: true
+```
+
 # Skull skin
 If your item's type is a PLAYER_HEAD, you can define its custom skin
 ```yaml
@@ -169,7 +181,7 @@ skript-effects:
       - broadcast "&a%player% has a very good pickaxe ! :)"
 ```
 
-You can set a chance of triggering the skill from 0 to 100, using ```chance``` option.
+You can set a chance of triggering the effect from 0 to 100, using ```chance``` option.
 
 ```yaml
 skript-effects:
