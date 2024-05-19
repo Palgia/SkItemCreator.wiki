@@ -42,8 +42,8 @@ If your item is a block, you can save the NBT of your item when placed. It means
 the item with the full original nbt (lore, name etc.) will drop.
 
 **Warning: Saving NBT in blocks is not natively supported by Minecraft. So please avoid using blocks that can be
-  changed by physics or other things, such as grass, ice... Or disable it by yourself.**
-**Note: Blocks which have this setting enabled can't be pushed by pistons.**
+  changed by physics or other things, such as grass, ice... Or disable it by yourself.**  
+**Note: Blocks which have this setting enabled can't be pushed by pistons. Explosions are supported.**
 
 ```yaml
 save-nbt: true
