@@ -169,6 +169,21 @@ skript-effects:
       - broadcast "&a%player% has a very good pickaxe ! :)"
 ```
 
+You can set a chance of triggering the skill from 0 to 100, using ```chance``` option.
+
+```yaml
+skript-effects:
+  cooleffect1:
+    #Chance of 50%
+    chance: 50
+    #All events: BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE
+    event: BREAK_BLOCK
+    #You can cancel events with 'cancel event' line (Does not work if event is not cancellable)
+    effects:
+      #- cancel event
+      - apply haste 2 to player for 5 seconds replacing the existing effect
+      - broadcast "&a%player% has a very good pickaxe ! :)"
+```
 # Custom durability
 Allows setting a custom durability on the item. The display of the durability can be changed in the config.yml file.  
 ```yaml
@@ -199,3 +214,17 @@ mythic-skills:
 
 In this example, the skill "CoolSkill" will be casted when right-clicking, using 30 mana, with a 12 seconds cooldown.   
 **All events**: BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE
+
+You can set a chance of triggering the skill from 0 to 100, using ```chance``` option.
+
+```yaml
+mythic-skills:
+  #Casts the spell verycoolspell on righ-click.
+  CoolSkill:
+    #Chance of 30%
+    chance: 30
+    mana-cost: 30
+    cooldown: 12 seconds
+    #All events: BREAK_BLOCK, DROP, ITEM_BREAK, RIGHT_CLICK, LEFT_CLICK, PLACE, KILL, DAMAGE
+    event: RIGHT_CLICK
+```
