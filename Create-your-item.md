@@ -82,7 +82,7 @@ trim:
   pattern: silence
 ```
 
-#Potion color
+# Potion color
 Define a custom color for your item if it's a potion. Must be HEX, without #
 ``` yaml
 potion-color: "1d1d21"
