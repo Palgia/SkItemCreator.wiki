@@ -37,7 +37,7 @@ lore:
   - "<#f60e57>line 2"
 ```
 
-# Save NBT
+# Save NBT (Only blocks)
 If your item is a block, you can save the NBT of your item when placed. It means that when a player break the block,
 the item with the full original nbt (lore, name etc.) will drop.
 
@@ -49,14 +49,14 @@ the item with the full original nbt (lore, name etc.) will drop.
 save-nbt: true
 ```
 
-# Self drop
+# Self drop (Only blocks)
 If your item is a block and has ```save-nbt: true```, you can define if the block should drop itself or not when broken.
 
 ```yaml
 self-drop: true
 ```
 
-# Skull skin
+# Skull skin (Only player heads)
 If your item's type is a PLAYER_HEAD, you can define its custom skin
 ```yaml
 skull-skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VmMGZjMTk5ZmVkMjNiMDdjZjFhMGVmYWRmNTY0N2UwNGQxNzVjNWQ3ZjMxNjdjNjhkZDBhNmJkNjIzMDdiMCJ9fX0=
@@ -68,13 +68,13 @@ Set your item's custom model data. Useful if you use your own server resource pa
 custom-model: 23
 ```
 
-# Dye
+# Dye (Only dyeable items)
 Colors the item with RGB data
 ```
 dye: 251,55,251
 ```
 
-# Trim
+# Trim (Only armors)
 Applies trim to the item (only works if the item is a piece of armor)
 ``` yaml
 trim:
@@ -82,12 +82,12 @@ trim:
   pattern: silence
 ```
 
-# Potion color
+# Potion color (Only potions)
 Define a custom color for your item if it's a potion. Must be HEX, without #
 ``` yaml
 potion-color: "1d1d21"
 ```
-# Potion effects
+# Potion effects (Only potions)
 Define effects for your potion, with the pattern <effect>:<duration>:<amplifier>
 ``` yaml
 potion-effects:
@@ -124,6 +124,20 @@ You can define the item's rarity. All rarities can be configured in config.yml
 ```yaml
 rarity: legendary
 ```
+
+# Item category
+You can store your object in a category of objects to differentiate it from others.    
+Useful for creating class objects, talismans etc.  
+
+**This feature is only useful when using the API**
+
+```yaml
+item-category: TALISMANS
+```
+```yaml
+item-category: CROSSBOWS
+```
+etc.
 
 # RPG stats
 **You need SkRPG installed to use this!**
