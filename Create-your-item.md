@@ -49,6 +49,13 @@ the item with the full original nbt (lore, name etc.) will drop.
 save-nbt: true
 ```
 
+# Self drop
+If your item is a block and has ```save-nbt: true```, you can define if the block should drop itself or not when broken.
+
+```yaml
+self-drop: true
+```
+
 # Skull skin
 If your item's type is a PLAYER_HEAD, you can define its custom skin
 ```yaml
