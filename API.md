@@ -145,4 +145,18 @@ Full repair.
 SKICDurabilityFullRepair(item: item) :: item:
 ```
 
+# Get a item from ID
+
+You can get an item from a provided ID, if it exists.
+
+```yaml
+SKICGetItemFromID(id: string)
+```
+
+Example:
+``` yaml
+command /givemyingot:
+   trigger:
+      give SKICGetItemFromID("cool_ingot") to player
+
 **THE API WILL BE EXTENDED SOON.**
