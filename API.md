@@ -158,5 +158,6 @@ Example:
 command /givemyingot:
    trigger:
       give SKICGetItemFromID("cool_ingot") to player
+```
 
 **THE API WILL BE EXTENDED SOON.**
